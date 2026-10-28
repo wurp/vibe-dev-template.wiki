@@ -8,6 +8,7 @@ Tap **[Create my app](https://github.com/new?template_owner=wurp&template_name=v
 
 1. Sign in to GitHub, or create a free account first.
 2. Give the repository a short name, like `plant-diary`.
+   - Optionally, write what the app should do under **Description**, for example "Reminds me when each of my houseplants needs water." Claude reads it when you start, so you don't have to explain twice.
 3. It's set to **Private**, so only you can see the code. Your app's download link works in Chrome while you're signed in to GitHub.
    - Choose **Public** instead if you want to send the link to friends. Anyone can then see the code. You can switch later under **Settings → General → Change visibility**.
    - Either way, never give Claude passwords or keys for the app.

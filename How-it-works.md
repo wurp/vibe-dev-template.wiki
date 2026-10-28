@@ -31,6 +31,9 @@ Claude Code cloud sessions ship Gradle 8.14.3, and the Gradle wrapper can't down
 
 ## Known limits
 
+- GitHub's GraphQL API isn't available from cloud sessions, so `gh repo view` and similar commands fail there. The template's instructions use REST calls (`gh api repos/{owner}/{repo} ...`) instead.
+- The Claude Android app ignores `claude.ai/code?repositories=…&prompt=…` and opens the last-used repository, so authors are told to check the repository name.
+
 - The Claude app's built-in browser can stall APK downloads, so the instructions say to use Chrome.
 - Play Protect scans every new build, because each one is a file it hasn't seen.
 - Template improvements don't reach repositories already made from it.
