@@ -10,7 +10,7 @@
 - **The download sits at 100% and never finishes.** You opened the link inside the Claude app. Long-press the link, copy it, and paste it into Chrome.
 - **The link shows "Not Found" (404).**
   - The first build may not be finished. Wait a few minutes, or ask Claude "is the new version ready?"
-  - If the repository is private, the link only works when you're signed in to GitHub in Chrome. Make the repository public, or sign in.
+  - If the repository is private, the link only works when Chrome is signed in to GitHub. Sign in at github.com in Chrome and try again.
 - **Play Protect says "Unsafe app blocked" or asks for a scan.** It does this for apps it hasn't seen before, which is every app you build. Choose **More details → Install anyway**, or let it scan. It scans every new version.
 - **"App not installed" when updating.** The new version was signed with a different key than the old one. Tell Claude. Don't uninstall unless Claude says to, because uninstalling deletes the app's data.
 - **I installed the update but nothing changed.** You probably downloaded before the new build finished. Wait a minute and open the link again.

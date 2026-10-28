@@ -15,7 +15,7 @@ For developers who want to know what's in the template, or adapt it.
 ## Pieces
 
 - **`app.properties`:** the app's `applicationId` and display name, read as UTF-8. The code namespace (`com.vibedev.app`) never changes, so source files never move.
-- **`keystore/debug.keystore`:** committed on purpose, so every build has the same signer and updates install over the old version. The `start-app` skill replaces it with a key unique to the app, once, before the first build.
+- **`keystore/debug.keystore`:** committed on purpose, so every build has the same signer and updates install over the old version. The `start-app` skill replaces it with a key unique to the app, once, before the first build. It's only as private as the repository, which is one reason Private is the recommended default.
 - **`CrashCatcher.kt`:** debug builds save uncaught exceptions and show them on the next launch with a "Copy for Claude" button.
 - **`.claude/hooks/session-start.sh`:** in cloud sessions, installs the Android SDK if `dl.google.com` is reachable, so Claude can compile before pushing. Builds there use the preinstalled `gradle`, because `./gradlew` can't download Gradle through the session proxy. Without `dl.google.com` it does nothing, and Actions builds everything.
 - **Skills** (`.claude/skills/`):

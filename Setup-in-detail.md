@@ -13,7 +13,11 @@ Do this in a web browser. The Claude app can't do it.
 1. Open [github.com/wurp/vibe-dev-template](https://github.com/wurp/vibe-dev-template).
 2. Tap **Use this template → Create a new repository**.
 3. Name it after your app, for example `plant-diary`.
-4. Leave it **Public**. The download link for your app only works without signing in if the repository is public. That also means anyone can read the code, so never give Claude passwords or keys for the app.
+4. Choose who can see it:
+   - **Private (recommended):** only you can see the code and download the app. The download link works in Chrome while you're signed in to GitHub, which you probably already are if you created your account on the phone.
+   - **Public:** anyone can see the code, and anyone you send the link to can install the app. Choose this if you want to share with friends. You can switch later under **Settings → General → Change visibility**.
+
+   Either way, never give Claude passwords or keys for the app.
 5. Tap **Create repository**.
 
 ## 3. Let Claude use the repository
@@ -39,7 +43,7 @@ Claude asks a couple of questions, such as what to call the app, then builds a f
 
 ## 5. Install it
 
-1. Long-press the link Claude gives you, choose **Copy link**, and paste it into **Chrome**. Opening it inside the Claude app can stall at 100%.
+1. Long-press the link Claude gives you, choose **Copy link**, and paste it into **Chrome**. Opening it inside the Claude app can stall at 100%. For a private repository, Chrome must be signed in to GitHub.
 2. If Chrome warns that the file could be harmful, tap **Download anyway**.
 3. Tap the finished download.
 4. The first time only:
