@@ -17,7 +17,8 @@ Tap **[Create my app](https://github.com/new?template_owner=wurp&template_name=v
 
 About a minute after you create it, your repository's page shows a **Start building with Claude** link at the top. (A small GitHub workflow adds it. Refresh the page if it isn't there yet.)
 
-1. Tap the link. It opens Claude Code on your repository.
+1. Tap the link. It opens the Code tab in the Claude app.
+   - **Check the repository name above the message box.** The Claude app may keep the repository you used last instead of your new one. If it's wrong, tap the name and pick your new repository. (In a browser, the link selects the right repository by itself.)
 2. If it's your first time, Claude may ask you to connect GitHub and to give Claude access to the repository. Approve each step.
 3. Describe what you want in a sentence or two. You don't need technical words. For example: "I keep forgetting to water my plants. Make me something to help."
 
