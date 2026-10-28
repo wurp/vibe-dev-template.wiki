@@ -2,6 +2,8 @@
 
 ## Setting up
 
+- **The "Start building with Claude" link never appeared.** Open your repository's **Actions** tab and look at "Add start link." If it failed or didn't run, start without the link (see [Setup in detail](Setup-in-detail#2-start-building)).
+- **The link opened Claude in the browser instead of the app.** That's fine; it works the same. Or start from the Claude app instead.
 - **My repository isn't in the list in the Claude app.** Claude doesn't have access to it yet. Add it to the Claude GitHub App: [github.com/settings/installations](https://github.com/settings/installations) → **Configure** next to Claude → add the repository.
 - **Claude asks me to approve GitHub permissions.** That's expected the first time. Approve them.
 
@@ -22,7 +24,7 @@
 
 ## Claude and GitHub
 
-- **Claude says it can't build the app in its session.** That's normal. GitHub builds it. See [Optional: faster checks](Setup-in-detail#optional-faster-checks).
+- **Claude says it can't build the app in its session.** That's normal. GitHub builds it. See [Faster checks](Faster-checks).
 - **My repository's `main` branch doesn't have my app.** Each Claude session saves its work on its own branch (`claude/...`). That's fine: the download link always has the latest version, and new sessions pick it up automatically.
 - **Claude says I've hit a usage limit.** Cloud sessions share your Claude plan's limits. Wait for the reset time it shows, then say "please continue."
 

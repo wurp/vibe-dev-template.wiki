@@ -14,6 +14,8 @@ For developers who want to know what's in the template, or adapt it.
 
 ## Pieces
 
+- **`.github/workflows/start-link.yml`:** runs once in a new repository and replaces the README placeholder with a "Start building with Claude" link (`claude.ai/code?repositories=<owner>/<repo>&prompt=…`). It does nothing in the template itself.
+
 - **`app.properties`:** the app's `applicationId` and display name, read as UTF-8. The code namespace (`com.vibedev.app`) never changes, so source files never move.
 - **`keystore/debug.keystore`:** committed on purpose, so every build has the same signer and updates install over the old version. The `start-app` skill replaces it with a key unique to the app, once, before the first build. It's only as private as the repository, which is one reason Private is the recommended default.
 - **`CrashCatcher.kt`:** debug builds save uncaught exceptions and show them on the next launch with a "Copy for Claude" button.
