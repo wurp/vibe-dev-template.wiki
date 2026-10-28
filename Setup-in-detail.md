@@ -16,16 +16,16 @@ Tap **[Create my app](https://github.com/new?template_owner=wurp&template_name=v
 
 ## 2. Start building
 
-About a minute after you create it, your repository's page shows a **Start building with Claude** link at the top. (A small GitHub workflow adds it. Refresh the page if it isn't there yet.)
+About a minute after you create it, your repository's page shows **Next: start building** with three steps. (A small GitHub workflow adds them. Refresh the page if they aren't there yet.)
 
-1. Tap the link. It opens the Code tab in the Claude app.
-   - **Check the repository name above the message box.** The Claude app may keep the repository you used last instead of your new one. If it's wrong, tap the name and pick your new repository. (In a browser, the link selects the right repository by itself.)
-2. If it's your first time, Claude may ask you to connect GitHub and to give Claude access to the repository. Approve each step.
-3. Describe what you want in a sentence or two. You don't need technical words. For example: "I keep forgetting to water my plants. Make me something to help."
+1. In the Claude app, open **Code** and tap **New session**.
+2. **Tap the repository name above the message box and choose your new repository.** The Claude app opens on whichever repository you used last, even if you got there from a link, so always check this.
+3. Send the message shown on your repository's page, for example "Start my app in plant-diary from its description." Naming the repository lets Claude catch it if you're in the wrong one.
+4. If it's your first time, Claude may ask you to connect GitHub and to give Claude access to the repository. Approve each step.
 
 Claude asks a couple of questions, such as what to call the app, then builds a first version. That takes a few minutes. Claude waits for GitHub to build the app, then gives you a download link.
 
-**Starting without the link:** in the Claude app, open **Code**, tap **New session**, tap the repository name above the message box, and pick your repository. If it isn't listed, see [Troubleshooting](Troubleshooting#setting-up).
+If your repository isn't in the list, see [Troubleshooting](Troubleshooting#setting-up).
 
 ## 3. Install it
 
@@ -42,4 +42,4 @@ Bookmark the link in Chrome. It always gives you the newest version.
 
 Tell Claude what to change, in plain words. When it says the new version is ready, open the same link and install over the old version. Your data stays.
 
-To come back later, use **Open this app in Claude** on your repository's page, or pick the repository in a new session. Claude picks up the latest version of your app automatically.
+To come back later, open your earlier session in the Claude app, or start a new session and pick the repository above the message box. Claude picks up the latest version of your app automatically.

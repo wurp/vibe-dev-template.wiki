@@ -2,8 +2,8 @@
 
 ## Setting up
 
-- **The "Start building with Claude" link never appeared.** Open your repository's **Actions** tab and look at "Add start link." If it failed or didn't run, start without the link (see [Setup in detail](Setup-in-detail#2-start-building)).
-- **The link opened the Claude app on a different repository.** The Claude app keeps the repository you used last. Tap the name above the message box and pick the right one. If you already asked for something in the wrong repository, Claude should notice and ask; tell it you meant the other app.
+- **The start steps never appeared on my repository's page.** Open the repository's **Actions** tab and look at "Add start link." Either way, you can start as described in [Setup in detail](Setup-in-detail#2-start-building).
+- **Claude is working in the wrong repository.** The Claude app opens on the repository you used last, even from a link. Tap the name above the message box and choose the right one. If Claude already changed the wrong app, its work is on a `claude/...` branch of that repository; tell Claude there what happened and ask it to undo the change.
 - **My repository isn't in the list in the Claude app.** Claude doesn't have access to it yet. Add it to the Claude GitHub App: [github.com/settings/installations](https://github.com/settings/installations) → **Configure** next to Claude → add the repository.
 - **Claude asks me to approve GitHub permissions.** That's expected the first time. Approve them.
 
