@@ -14,7 +14,6 @@ For developers who want to know what's in the template, or adapt it.
 
 ## Pieces
 
-- **`.github/workflows/start-link.yml`:** runs once in a new repository and replaces the README placeholder with start steps that name the repository, plus a pre-filled `claude.ai/code?repositories=…&prompt=…` link that works on computers. The first message names the repository, so `CLAUDE.md` can tell Claude to stop if it's in a different one. It does nothing in the template itself.
 
 - **`app.properties`:** the app's `applicationId` and display name, read as UTF-8. The code namespace (`com.vibedev.app`) never changes, so source files never move.
 - **`keystore/debug.keystore`:** committed on purpose, so every build has the same signer and updates install over the old version. The `start-app` skill replaces it with a key unique to the app, once, before the first build. It's only as private as the repository, which is one reason Private is the recommended default.
@@ -32,7 +31,7 @@ Claude Code cloud sessions ship Gradle 8.14.3, and the Gradle wrapper can't down
 ## Known limits
 
 - GitHub's GraphQL API isn't available from cloud sessions, so `gh repo view` and similar commands fail there. The template's instructions use REST calls (`gh api repos/{owner}/{repo} ...`) instead.
-- The Claude Android app ignores `claude.ai/code?repositories=…&prompt=…` and opens the last-used repository, so the start steps tell authors to choose the repository by hand.
+- The Claude Android app ignores `claude.ai/code?repositories=…&prompt=…` and opens the last-used repository, so the setup tells authors to choose the repository by hand. As a guard, `CLAUDE.md` tells Claude to change nothing if asked to start a new app in a repository that already has one.
 
 - The Claude app's built-in browser can stall APK downloads, so the instructions say to use Chrome.
 - Play Protect scans every new build, because each one is a file it hasn't seen.
