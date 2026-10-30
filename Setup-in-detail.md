@@ -30,9 +30,13 @@ Skip this if you gave Claude access to all your repositories. If you skip it by 
 
 ### 3. Start building in the Claude app
 
-1. Open **Code** and tap **New session**.
-2. **Tap the repository name above the message box and choose your new repository.** The Claude app opens on whichever repository you used last, so always check this.
-3. Send `Start my new app from this repository's description.`, or describe the app in a sentence or two. You don't need technical words.
+1. Tap **[Open Claude Code](https://claude.ai/code?prompt=Start%20my%20new%20app%20from%20this%20repository%27s%20description.)**, or open **Code** → **New session** in the Claude app.
+2. **Tap the repository name above the message box and choose your new repository.** Claude opens on whichever repository you used last, so always check this.
+3. Send this (the copy button copies it), or describe the app in a sentence or two. You don't need technical words.
+
+   ```
+   Start my new app from this repository's description.
+   ```
 
 Claude asks a couple of questions, such as what to call the app, then builds a first version. That takes a few minutes. Claude waits for GitHub to build the app, then gives you a download link.
 
