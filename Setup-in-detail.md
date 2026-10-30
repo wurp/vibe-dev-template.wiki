@@ -8,7 +8,9 @@ You need:
 - A **Claude Pro or Max** plan. Claude Code in the cloud isn't on the Free plan.
 - A free **GitHub** account: [github.com/signup](https://github.com/signup). It stores your app's code and builds it.
 
-Then connect GitHub to Claude once: go to [claude.ai/code](https://claude.ai/code), sign in, and connect GitHub when asked. If it offers to install the Claude GitHub App, you can choose **Only select repositories** (you'll add each app's repository in step 2 below) or **All repositories** (then you can skip step 2 from now on, but Claude can reach everything you have).
+Then connect GitHub to Claude once: go to [claude.ai/code](https://claude.ai/code), sign in, and connect GitHub when asked.
+
+GitHub may also ask you to install **Claude** on your GitHub account. That's a GitHub web page, not a phone app: GitHub calls these integrations "GitHub Apps". It controls which repositories Claude can work on. Choose **Only select repositories** (you'll add each app's repository in step 2 below), or **All repositories** (then you can skip step 2 from now on, but Claude can reach everything you have).
 
 ## Each new app
 
@@ -24,7 +26,7 @@ Tap **Create repository**.
 
 ### 2. Give Claude access to it
 
-Tap **[Give Claude access](https://github.com/apps/claude/installations/new)**, choose your account, and under **Repository access** add the new repository. Save.
+Tap **[Give Claude access](https://github.com/apps/claude/installations/new)**. It opens a GitHub web page; there's nothing to install on your phone. Choose your account, and under **Repository access** add the new repository. Save.
 
 Skip this if you gave Claude access to all your repositories. If you skip it by mistake, the repository won't appear in the Claude app's list, or Claude will ask for access when it starts.
 
